@@ -1,0 +1,30 @@
+.navbar {
+    display: flex;                    /* logo y links en fila */
+    justify-content: space-between;   /* logo a la izquierda, links a la derecha */
+    align-items: center;              /* centrados verticalmente */
+    background: var(--color-dark);
+    color: #ffffff;
+    padding: 12px var(--space);
+}
+
+.navbar__logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.navbar__links {
+    display: flex;
+    gap: var(--space);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar__links a {                  /* los <a> dentro de .navbar__links */
+    color: #ffffff;
+    text-decoration: none;            /* quita el subrayado */
+}
+
+.navbar__links a:hover {
+    text-decoration: underline;
+}

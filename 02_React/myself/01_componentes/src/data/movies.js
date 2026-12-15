@@ -1,0 +1,55 @@
+export const movies = [
+    {
+        id: 1,
+        title: 'Dune: Parte III',
+        genre: 'Sci-Fi',
+        rating: 9.0,
+        year: 2026,
+        description: 'Paul Atreides se enfrenta a las consecuencias de su guerra santa.',
+        image: '🏜️',
+        color: '#a49d9d',
+    },
+    {
+        id: 2,
+        title: 'Rambo',
+        genre: 'Acción',
+        rating: 8.0,
+        year: 1980,
+        description: 'John Rambo es un pendejo con ametralladora.',
+        image: '💥',
+        color: '#cb1515',
+    },
+    {
+        id: 3,
+        title: 'Loco por Mary',
+        genre: 'Comedia',
+        rating: 7.0,
+        year: 1994,
+        description: 'Mary es una rubia mamacita',
+        image: '😂',
+        color: '#4e88d9',
+    },
+    {
+        id: 4,
+        title: 'El padrino I',
+        genre: 'Drama',
+        rating: 10.0,
+        year: 1978,
+        description: 'historia de mafiosos aplicada a la vida real',
+        image: '🎭',
+        color: '#2b2424',
+    },
+    {
+        id: 5,
+        title: 'La profesia',
+        genre: 'Terror',
+        rating: 8.0,
+        year: 1975,
+        description: 'Una historia de miedo',
+        image: '👻',
+        color: '#398b39',
+    },
+    // ...añade aquí 4 películas más (Acción, Comedia, Drama, Terror)
+]
+
+export const genres = ['Acción', 'Comedia', 'Drama', 'Terror', 'Sci-Fi']

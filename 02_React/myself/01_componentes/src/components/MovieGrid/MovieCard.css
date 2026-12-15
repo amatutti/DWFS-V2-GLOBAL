@@ -1,0 +1,41 @@
+.movie-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;                /* que la imagen respete las esquinas redondeadas */
+    display: flex;
+    flex-direction: column;
+}
+
+.movie-card__image {
+    font-size: 3.5rem;
+    text-align: center;
+    padding: 24px 0;                 /* el color de fondo lo pone el style={{}} del JSX */
+}
+
+.movie-card__body {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex: 1;                         /* el cuerpo crece: todos los botones quedan alineados abajo */
+}
+
+.movie-card__body h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+.movie-card__button {
+    margin-top: auto;                /* empuja el botón al fondo de la tarjeta */
+    padding: 8px;
+    background: var(--color-dark);
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.movie-card__button:hover {
+    background: #555555;
+}

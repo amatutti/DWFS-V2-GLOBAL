@@ -1,0 +1,10 @@
+.movie-grid__title {
+    margin-top: 0;
+}
+
+.movie-grid__cards {
+    display: grid;                                          /* cuadrícula */
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    /* "tantas columnas como quepan, cada una de mínimo 180px, repartiendo el sobrante" */
+    gap: var(--space);
+}

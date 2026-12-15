@@ -1,0 +1,25 @@
+/* Variables globales: se definen una vez y se usan en todos los .css con var(--nombre).
+   Si quieres cambiar un color, lo cambias solo aquí. */
+:root {
+  --color-bg: #f2f2f2;       /* fondo de la página */
+  --color-surface: #ffffff;  /* fondo de tarjetas y paneles */
+  --color-dark: #333333;     /* navbar y footer */
+  --color-text: #222222;     /* texto principal */
+  --color-muted: #666666;    /* texto secundario */
+  --color-border: #cccccc;   /* bordes */
+  --space: 16px;             /* espaciado base */
+  --radius: 8px;             /* esquinas redondeadas */
+  --sidebar-width: 240px;    /* ancho del panel lateral */
+  font-family: system-ui, Arial, sans-serif;
+  color: var(--color-text);
+}
+
+/* Reset: el ancho de cada caja incluye su padding y borde (evita sorpresas al calcular tamaños) */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;                       /* el navegador pone 8px por defecto: los quitamos */
+  background: var(--color-bg);
+}

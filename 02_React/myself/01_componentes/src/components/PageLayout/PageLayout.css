@@ -1,0 +1,10 @@
+.page-layout {
+    flex: 1; /* crece para llenar el espacio libre: así el footer queda abajo */
+    display: flex; /* flexbox en fila (la dirección por defecto) */
+    gap: var(--space); /* separación entre sidebar y main */
+    padding: var(--space);
+}
+
+.page-layout__main {
+    flex: 1; /* el main ocupa todo el ancho que deja el sidebar */
+}

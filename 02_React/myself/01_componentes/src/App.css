@@ -1,0 +1,5 @@
+.app {
+  min-height: 100vh;         /* ocupa como mínimo toda la altura de la ventana */
+  display: flex;             /* flexbox... */
+  flex-direction: column;    /* ...en columna: un hijo debajo de otro */
+}
