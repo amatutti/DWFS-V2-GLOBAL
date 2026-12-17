@@ -1,0 +1,24 @@
+.favorites {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    position: sticky;              /* se queda fija al hacer scroll */
+    top: 20px;
+}
+.favorites h3 { margin-top: 0; }
+.favorites ul { list-style: none; padding: 0; margin: 0; }
+.favorites li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid var(--border);
+}
+.favorites button {
+    background: none;
+    border: none;
+    color: var(--muted);
+    cursor: pointer;
+}
+.favorites p { color: var(--muted); font-size: 0.9rem; }

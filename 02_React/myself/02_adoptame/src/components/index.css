@@ -1,0 +1,32 @@
+/* Tema oscuro (por defecto) */
+:root {
+  --bg: #1e1e1e;
+  --surface: #2b2b2b;
+  --text: #eeeeee;
+  --muted: #aaaaaa;
+  --border: #444444;
+  --accent: #dddddd;       /* botón activo */
+  --accent-text: #111111;
+  --radius: 10px;
+  font-family: system-ui, Arial, sans-serif;
+}
+
+/* Tema claro: mismas variables, otros valores. Se activa poniendo class="light" en <html> */
+:root.light {
+  --bg: #f2f2f2;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted: #666666;
+  --border: #cccccc;
+  --accent: #333333;
+  --accent-text: #ffffff;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  transition: background 0.3s, color 0.3s;   /* cambio de tema suave */
+}

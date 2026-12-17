@@ -1,0 +1,24 @@
+.animal-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.animal-card__emoji { font-size: 3rem; }
+.animal-card h3 { margin: 4px 0; }
+.animal-card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+
+.animal-card__btn {
+    margin-top: auto;
+    padding: 6px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--text);
+    cursor: pointer;
+}

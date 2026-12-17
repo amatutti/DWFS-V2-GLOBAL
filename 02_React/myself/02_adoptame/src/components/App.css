@@ -1,0 +1,8 @@
+.app-main {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 260px;   /* contenido flexible + barra lateral de 260px */
+    gap: 20px;
+    align-items: start;
+}
+.app-loading { padding: 20px; color: var(--muted); }

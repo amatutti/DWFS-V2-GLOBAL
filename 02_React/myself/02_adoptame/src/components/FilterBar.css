@@ -1,0 +1,21 @@
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;            /* si no caben, bajan a otra línea */
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.filter-bar__btn {
+    padding: 6px 14px;
+    border: 1px solid var(--border);
+    border-radius: 20px;        /* forma de "píldora" */
+    background: var(--surface);
+    color: var(--text);
+    cursor: pointer;
+}
+
+.filter-bar__btn.active {     /* botón que tiene A LA VEZ las dos clases */
+    background: var(--accent);
+    color: var(--accent-text);
+}
